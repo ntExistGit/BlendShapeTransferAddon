@@ -188,7 +188,7 @@ class BSO_UL_shape_keys(bpy.types.UIList):
 
 
 class BSO_PT_panel(Panel):
-    bl_label = "Shape Keys Overlay"
+    bl_label = "Blend Shape Overlay"
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = "BST"
