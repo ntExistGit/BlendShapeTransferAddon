@@ -272,3 +272,6 @@ def unregister():
     for c in reversed(classes):
         bpy.utils.unregister_class(c)
     bst_clear_scene_properties()
+
+if __name__ == "__main__":
+    register()
